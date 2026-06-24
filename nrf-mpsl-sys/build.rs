@@ -180,6 +180,7 @@ fn main() {
         .header("./third_party/nordic/nrfxlib/mpsl/include/mpsl_temp.h")
         .header("./third_party/nordic/nrfxlib/mpsl/include/mpsl_timeslot.h")
         .header("./third_party/nordic/nrfxlib/mpsl/include/mpsl_tx_power.h")
+        .header("./third_party/nordic/nrfxlib/mpsl/include/mpsl_radio_notification.h")
         .header("./third_party/nordic/nrfxlib/mpsl/include/nrf_errno.h")
         .header("./third_party/nordic/nrfxlib/mpsl/include/protocol/mpsl_cx_protocol_api.h")
         .header("./third_party/nordic/nrfxlib/mpsl/include/protocol/mpsl_dppi_protocol_api.h");
